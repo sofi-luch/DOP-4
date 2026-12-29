@@ -11,7 +11,7 @@ ok = True
 prog = "solution.exe" if os.name == "nt" else "./solution"
 for inp, expected in tests:
     result = subprocess.run(
-        [prog], 
+        [prog],
         input=inp,
         capture_output=True,
         text=True,
